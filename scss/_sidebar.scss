@@ -43,23 +43,25 @@
   }
 }
 
-#addNoteBtn {
+.sidebar__buttons {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  align-items: stretch;
+}
+
+.sidebar__button {
+  flex: 1 0 1;
+  display: block;
   text-transform: uppercase;
   background-color: var(--highlight);
   color: #222;
   font-weight: 700;
-  padding: 1rem;
+  padding: 1rem 0.5rem;
 
   &:hover,
   &:focus {
     opacity: 0.8;
-  }
-
-  .plus-icon {
-    width: 1rem;
-    vertical-align: middle;
-    top: -0.1em;
-    position: relative;
   }
 }
 

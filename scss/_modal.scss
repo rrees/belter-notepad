@@ -1,0 +1,26 @@
+.modal {
+  position: fixed;
+  max-width: 80vw;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #444;
+  padding: 2rem;
+  width: 400px;
+  box-shadow: 5px 5px 20px rgba(0, 0, 0);
+
+  h3 {
+    margin-top: 0;
+  }
+
+  .modal__close {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    text-transform: uppercase;
+    text-decoration: underline;
+    text-decoration-color: var(--highlight);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 2px;
+  }
+}

@@ -4,11 +4,14 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#222222" />
-    <meta name="description" content="A notepad that keeps your notes stored privately in the browser.">
+    <meta
+      name="description"
+      content="A notepad that keeps your notes stored privately in the browser."
+    />
     <title>Notepad</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fira+Code&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="./scss/styles.scss" />
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="apple-touch-icon" href="./images/logo192.png" />
@@ -54,7 +57,10 @@
         >
           <span>Full Width</span>
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-            <path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+            <path
+              fill="currentColor"
+              d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"
+            />
           </svg>
         </button>
 
@@ -65,7 +71,10 @@
         >
           <span>Word Wrap</span>
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-            <path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+            <path
+              fill="currentColor"
+              d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"
+            />
           </svg>
         </button>
 
@@ -118,15 +127,28 @@
 
       <nav class="sidebar">
         <div id="noteBtns" class="notes-list"></div>
-        <button id="addNoteBtn">Add Note</button>
+        <div class="sidebar__buttons">
+          <button id="addNoteBtn" class="sidebar__button">Add Note</button>
+        </div>
       </nav>
+
+      <!-- <aside class="modal">
+        <h3>New Version!</h3>
+        <p>Here's what's new in v0.3.0</p>
+        <ul>
+          <li>Something</li>
+          <li>Something else</li>
+          <li>Feature 3</li>
+          <li>Last one</li>
+        </ul>
+        <button class="modal__close">Close</button>
+      </aside> -->
     </div>
     <script type="module" src="./js/app.ts"></script>
     <script type="module">
-      navigator.serviceWorker.register(
-        new URL('service-worker.js', import.meta.url),
-        {type: 'module'}
-      );
+      navigator.serviceWorker.register(new URL("service-worker.js", import.meta.url), {
+        type: "module",
+      });
     </script>
   </body>
 </html>
