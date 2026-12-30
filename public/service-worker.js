@@ -1,5 +1,3 @@
-import "regenerator-runtime/runtime";
-
 const CACHE_NAME = "offline";
 const OFFLINE_URL = new URL("./", self.registration.scope).href;
 

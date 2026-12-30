@@ -1,9 +1,7 @@
 
 node_modules
-.cache
 dist
 yarn-error.log
 
 # Local Netlify folder
 .netlify
-.parcel-cache
