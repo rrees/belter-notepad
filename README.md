@@ -6,9 +6,8 @@
 - CSS
 - Vite
 
-### GitHub Pages
+### Deployment to GitHub Pages
 
-In the repository's **Settings > Pages**, set **Source** to **GitHub Actions**.
 The deployment workflow builds and publishes the site on pushes to `main`, or
 when run manually from the **Actions** tab.
 
