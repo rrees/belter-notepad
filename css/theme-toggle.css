@@ -1,7 +1,4 @@
-.theme-toggle {
-  display: none;
-}
-
+.theme-toggle,
 .theme-toggle__input {
   display: none;
 }
@@ -17,7 +14,7 @@
   position: relative;
   box-shadow: 2px 2px 2px rgb(0 0 0 / 30%) inset;
 
-  &:before {
+  &::before {
     content: "🌞";
     background: white;
     width: 1.5rem;
@@ -25,21 +22,20 @@
     border-radius: 1em;
     position: absolute;
     top: 50%;
-    left: 0.1rem;
-    transform: translate(0%, -50%) rotate(0deg);
     left: 3px;
+    transform: translate(0%, -50%) rotate(0deg);
     text-align: center;
     transition: all 1s ease;
   }
 }
 
-.theme-toggle__input:checked + .theme-toggle__label:before {
+.theme-toggle__input:checked + .theme-toggle__label::before {
   content: "🌛";
   left: calc(100% - 1.5rem - 3px);
   transform: translate(0%, -50%) rotate(360deg);
 }
 
-@media screen and (min-width: 1000px) {
+@media screen and (width >= 1000px) {
   .theme-toggle__label {
     display: block;
   }

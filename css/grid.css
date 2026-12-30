@@ -17,7 +17,7 @@
   grid-area: main;
 }
 
-@media screen and (min-width: 1000px) {
+@media screen and (width >= 1000px) {
   .grid {
     display: grid;
     grid-template-columns: auto 12rem;
@@ -30,12 +30,13 @@
   .editor {
     grid-area: editor;
   }
+
   .sidebar {
     grid-area: sidebar;
   }
 }
 
-@media screen and (min-width: 1200px) {
+@media screen and (width >= 1200px) {
   .grid {
     grid-template-columns: auto 16rem;
   }

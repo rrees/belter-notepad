@@ -65,7 +65,7 @@
   }
 }
 
-@media screen and (min-width: 1000px) {
+@media screen and (width >= 1000px) {
   .sidebar {
     border-left: 1px solid var(--separator);
     display: flex;

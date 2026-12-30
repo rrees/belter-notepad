@@ -2,7 +2,7 @@
 
 ### Built with
 * Typescript
-* SASS
+* CSS
 * Parcel
 
 ### GitHub Pages
