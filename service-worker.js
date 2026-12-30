@@ -1,8 +1,7 @@
 import "regenerator-runtime/runtime";
 
 const CACHE_NAME = "offline";
-const OFFLINE_URL = "/";
-const cache_files = ["/index.html", "/"];
+const OFFLINE_URL = new URL("./", self.registration.scope).href;
 
 self.addEventListener("install", function (event) {
   console.log("[ServiceWorker] Install");

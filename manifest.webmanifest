@@ -15,10 +15,10 @@
       "purpose": "any maskable"
     }
   ],
-  "start_url": "/",
+  "start_url": "./",
   "background_color": "#222",
   "display": "standalone",
-  "scope": "/",
+  "scope": "./",
   "theme_color": "#222",
   "description": "Your personal private notepad"
 }
